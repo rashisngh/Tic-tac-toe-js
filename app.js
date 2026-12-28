@@ -15,7 +15,6 @@ const winPatterns=[
     [1,4,7],
     [2,5,8],
     [2,4,6],
-    [2,4,5],
     [3,4,5],
     [6,7,8]
 ];
@@ -83,10 +82,13 @@ const checkWinner = () =>{
             if(pos1val === pos2val && pos2val === pos3val){
                 console.log("Winner", pos1val);
                 showWinner(pos1val);
+                return true;
             }
         }
         
     }
+
+    return false;
 };
 
 
